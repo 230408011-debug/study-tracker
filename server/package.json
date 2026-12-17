@@ -1,0 +1,16 @@
+{
+  "name": "study-tracker-server",
+  "version": "1.0.0",
+  "description": "Express 5 + Mongoose API for Study Tracker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --env-file=.env --watch server.js",
+    "seed": "node --env-file=.env seed.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.12.1"
+  }
+}
