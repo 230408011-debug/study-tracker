@@ -8,7 +8,7 @@ Stand-alone full-stack study course and task tracker built with **React + Vite +
 
 1. Clone the repository and enter the folder:
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/230408011-debug/study-tracker.git
    cd study-tracker
    ```
 2. Copy the root environment template and fill in your credentials:
